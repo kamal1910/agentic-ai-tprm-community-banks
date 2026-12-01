@@ -2,7 +2,7 @@
 
 An open, practical toolkit to help U.S. community banks and credit unions assess and manage the third-party risk of AI agents and the Model Context Protocol (MCP) servers and tools those agents connect to.
 
-> Status: early draft (v0.1, in progress). Feedback and contributions are welcome.
+> Status: v0.1 draft of the risk mapping is available ([read it here](mapping/v0.1-risk-mapping.md)). Feedback and contributions are welcome.
 
 ## The problem
 
@@ -19,11 +19,12 @@ Existing resources cover parts of the picture: the OWASP Top 10 for Agentic Appl
 
 | Component | Purpose | Status |
 | --- | --- | --- |
-| Risk mapping | Maps agentic AI and MCP risks (OWASP Agentic Top 10, OWASP MCP Top 10) to the third-party risk lifecycle in the proposed interagency guidance | In progress |
+| [Risk mapping](mapping/v0.1-risk-mapping.md) | Maps agentic AI and MCP risks (OWASP Agentic Top 10, OWASP MCP Top 10) to the third-party risk lifecycle in the proposed interagency guidance | Draft v0.1 |
+| [Agent visibility](mapping/v0.1-risk-mapping.md#part-3-minimum-visibility-over-agents) | The minimum a bank should be able to see about its agents (tool calls, tool changes, idle agents, unusual behaviour) using the SIEM it already runs | Draft v0.1 |
 | Risk tiering | A simple way to decide how much scrutiny an agent tool needs, based on the data it touches and the actions it can take | Planned |
 | Evidence requirements | What to ask vendors for at each tier, and what counts as acceptable evidence | Planned |
 | Assessment questionnaire | A short, bank-ready questionnaire for MCP servers and agent tools | Planned |
-| Ongoing monitoring | What to watch after approval: tool changes, new permissions, new vulnerabilities, agent behaviour | Planned |
+| Detection rules | Ready-to-use SIEM detection rules for agent and MCP activity | Planned |
 | Shared assessment model | How several small institutions could pool assessments of common tools | Planned |
 
 ## Who it is for
@@ -41,14 +42,14 @@ Existing resources cover parts of the picture: the OWASP Top 10 for Agentic Appl
 
 ## Roadmap
 
-1. v0.1: Risk mapping (agentic and MCP risks to the third-party risk lifecycle)
+1. v0.1: Risk mapping and minimum agent visibility (draft available)
 2. v0.2: Risk tiering and evidence requirements
 3. v0.3: Assessment questionnaire
-4. v0.4: Ongoing monitoring guidance and the shared assessment model
+4. v0.4: SIEM detection rules and the shared assessment model
 
 ## Contributing
 
-Feedback from bank and credit union practitioners, auditors and AI security specialists is especially valuable. Open an issue or a pull request, or get in touch.
+Feedback from bank and credit union practitioners, auditors and AI security specialists is especially valuable. The [risk mapping](mapping/v0.1-risk-mapping.md) ends with open questions; answers to any of them are welcome. Open an issue or a pull request, or get in touch.
 
 ## Disclaimer
 
